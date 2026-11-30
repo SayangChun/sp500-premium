@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T01:14:49+08:00",
+  "generated_at": "2026-11-30T14:20:53+08:00",
   "scope": "仅跟踪标普500指数（剔除行业/主题衍生品）",
   "config": {
     "position_default": 0.95,
@@ -9,16 +9,16 @@
     "es_futures": {
       "name": "E-mini S&P 500（12月）",
       "source": "tencent",
-      "price": 7293.09,
-      "prev_close": 7195.75,
-      "chg_pct": 1.35,
-      "time": "2026-11-28 01:14:03"
+      "price": 7364.43,
+      "prev_close": 7308.25,
+      "chg_pct": 0.77,
+      "time": "2026-11-30 14:19:01"
     },
     "fx": {
       "name": "USD/CNY",
       "source": "Yahoo",
-      "price": 6.6441,
-      "time": "2026-11-28 01:12:53"
+      "price": 6.6531,
+      "time": "2026-11-30 14:19:16"
     },
     "spx_klines": {
       "2026-10-09": 7811.54,
@@ -55,11 +55,11 @@
       "2026-11-23": 7237.17,
       "2026-11-24": 7201.09,
       "2026-11-25": 7182.78,
-      "2026-11-27": 7277.75
+      "2026-11-27": 7297.49
     },
     "spx_last": {
       "date": "2026-11-27",
-      "close": 7277.75
+      "close": 7297.49
     }
   },
   "funds": [
@@ -69,10 +69,10 @@
       "company": "博时基金",
       "market": "SH",
       "secid": "1.513500",
-      "price": 2.543,
-      "chg_pct": 0.00054,
+      "price": 2.553,
+      "chg_pct": 0.0001,
       "amount": null,
-      "quote_time": "2026-11-27 16:11:51",
+      "quote_time": "2026-11-30 14:19:20",
       "quote_source": "push2",
       "nav_source": "fundmobapi",
       "nav": 2.2787,
@@ -84,7 +84,7 @@
       "r_idx_parts": null,
       "est_nav": null,
       "premium_pct": null,
-      "naive_premium_pct": 11.6,
+      "naive_premium_pct": 12.04,
       "haoetf": null
     },
     {
@@ -93,10 +93,10 @@
       "company": "国泰基金",
       "market": "SZ",
       "secid": "0.159612",
-      "price": 1.986,
-      "chg_pct": 0.00042,
+      "price": 1.991,
+      "chg_pct": 5e-05,
       "amount": null,
-      "quote_time": "2026-11-27 15:34:48",
+      "quote_time": "2026-11-30 14:19:18",
       "quote_source": "push2",
       "nav_source": "fundmobapi",
       "nav": 1.7875,
@@ -108,7 +108,7 @@
       "r_idx_parts": null,
       "est_nav": null,
       "premium_pct": null,
-      "naive_premium_pct": 11.1,
+      "naive_premium_pct": 11.38,
       "haoetf": null
     },
     {
@@ -117,10 +117,10 @@
       "company": "华夏基金",
       "market": "SZ",
       "secid": "0.159655",
-      "price": 1.926,
-      "chg_pct": 0.00053,
+      "price": 1.927,
+      "chg_pct": 1e-05,
       "amount": null,
-      "quote_time": "2026-11-27 15:34:45",
+      "quote_time": "2026-11-30 14:19:18",
       "quote_source": "push2",
       "nav_source": "fundmobapi",
       "nav": 1.7422,
@@ -132,7 +132,7 @@
       "r_idx_parts": null,
       "est_nav": null,
       "premium_pct": null,
-      "naive_premium_pct": 10.55,
+      "naive_premium_pct": 10.61,
       "haoetf": null
     },
     {
@@ -141,10 +141,10 @@
       "company": "南方基金",
       "market": "SH",
       "secid": "1.513650",
-      "price": 1.908,
-      "chg_pct": 0.00043999999999999996,
+      "price": 1.918,
+      "chg_pct": 0.0001,
       "amount": null,
-      "quote_time": "2026-11-27 16:11:55",
+      "quote_time": "2026-11-30 14:19:21",
       "quote_source": "push2",
       "nav_source": "fundmobapi",
       "nav": 1.7364,
@@ -156,7 +156,7 @@
       "r_idx_parts": null,
       "est_nav": null,
       "premium_pct": null,
-      "naive_premium_pct": 9.88,
+      "naive_premium_pct": 10.46,
       "haoetf": null
     },
     {
@@ -165,10 +165,10 @@
       "company": "易方达基金",
       "market": "SZ",
       "secid": "0.161125",
-      "price": 3.134,
-      "chg_pct": 0.00054,
+      "price": 3.147,
+      "chg_pct": 0.00013,
       "amount": null,
-      "quote_time": "2026-11-27 15:34:54",
+      "quote_time": "2026-11-30 14:19:15",
       "quote_source": "push2",
       "nav_source": "fundmobapi",
       "nav": 2.9308,
@@ -180,7 +180,7 @@
       "r_idx_parts": null,
       "est_nav": null,
       "premium_pct": null,
-      "naive_premium_pct": 6.93,
+      "naive_premium_pct": 7.38,
       "haoetf": null
     }
   ]
