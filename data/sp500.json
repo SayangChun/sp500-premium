@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:36:51+08:00",
+  "generated_at": "2026-12-05T01:43:26+08:00",
   "scope": "仅跟踪标普500指数（剔除行业/主题衍生品）",
   "config": {
     "position_default": 0.95,
@@ -9,19 +9,18 @@
     "es_futures": {
       "name": "E-mini S&P 500（12月）",
       "source": "tencent",
-      "price": 7389.55,
+      "price": 7318.77,
       "prev_close": 7415.5,
-      "chg_pct": -0.35,
-      "time": "2026-12-04 21:35:04"
+      "chg_pct": -1.3,
+      "time": "2026-12-05 01:42:06"
     },
     "fx": {
       "name": "USD/CNY",
       "source": "Yahoo",
-      "price": 6.6556,
-      "time": "2026-12-04 21:32:50"
+      "price": 6.6538,
+      "time": "2026-12-05 01:40:50"
     },
     "spx_klines": {
-      "2026-10-15": 7744.06,
       "2026-10-16": 7659.44,
       "2026-10-19": 7690.73,
       "2026-10-20": 7712.57,
@@ -55,11 +54,12 @@
       "2026-11-30": 7344.73,
       "2026-12-01": 7404.2,
       "2026-12-02": 7401.26,
-      "2026-12-03": 7405.98
+      "2026-12-03": 7405.98,
+      "2026-12-04": 7311.68
     },
     "spx_last": {
-      "date": "2026-12-03",
-      "close": 7405.98
+      "date": "2026-12-04",
+      "close": 7311.68
     }
   },
   "funds": [
@@ -78,15 +78,15 @@
       "nav": 2.348,
       "nav_date": "2026-12-03",
       "nav_chg_pct": 0.01,
-      "position": 1.0041,
+      "position": 1.0033,
       "position_method": "rolling_ols",
-      "position_points": 20,
+      "position_points": 19,
       "r_idx_parts": {
-        "overnight": 0.0,
-        "today": -0.35
+        "overnight": -1.273,
+        "today": -1.304
       },
-      "est_nav": 2.3397,
-      "premium_pct": 9.41,
+      "est_nav": 2.2873,
+      "premium_pct": 11.92,
       "naive_premium_pct": 9.03,
       "haoetf": null
     },
@@ -105,15 +105,15 @@
       "nav": 1.8417,
       "nav_date": "2026-12-03",
       "nav_chg_pct": 0.01,
-      "position": 1.0016,
+      "position": 1.0008,
       "position_method": "rolling_ols",
-      "position_points": 20,
+      "position_points": 19,
       "r_idx_parts": {
-        "overnight": 0.0,
-        "today": -0.35
+        "overnight": -1.273,
+        "today": -1.304
       },
-      "est_nav": 1.8352,
-      "premium_pct": 8.27,
+      "est_nav": 1.7942,
+      "premium_pct": 10.75,
       "naive_premium_pct": 7.89,
       "haoetf": null
     },
@@ -132,15 +132,15 @@
       "nav": 1.797,
       "nav_date": "2026-12-03",
       "nav_chg_pct": 0.11,
-      "position": 0.9987,
+      "position": 0.9978,
       "position_method": "rolling_ols",
-      "position_points": 20,
+      "position_points": 19,
       "r_idx_parts": {
-        "overnight": 0.0,
-        "today": -0.35
+        "overnight": -1.273,
+        "today": -1.304
       },
-      "est_nav": 1.7907,
-      "premium_pct": 7.39,
+      "est_nav": 1.7508,
+      "premium_pct": 9.84,
       "naive_premium_pct": 7.01,
       "haoetf": null
     },
@@ -159,15 +159,15 @@
       "nav": 1.7895,
       "nav_date": "2026-12-03",
       "nav_chg_pct": 0.02,
-      "position": 1.0037,
+      "position": 1.0031,
       "position_method": "rolling_ols",
-      "position_points": 20,
+      "position_points": 19,
       "r_idx_parts": {
-        "overnight": 0.0,
-        "today": -0.35
+        "overnight": -1.273,
+        "today": -1.304
       },
-      "est_nav": 1.7832,
-      "premium_pct": 7.5,
+      "est_nav": 1.7432,
+      "premium_pct": 9.97,
       "naive_premium_pct": 7.12,
       "haoetf": null
     },
@@ -186,15 +186,15 @@
       "nav": 3.0156,
       "nav_date": "2026-12-03",
       "nav_chg_pct": 0.02,
-      "position": 0.949,
+      "position": 0.9486,
       "position_method": "rolling_ols",
-      "position_points": 20,
+      "position_points": 19,
       "r_idx_parts": {
-        "overnight": 0.0,
-        "today": -0.35
+        "overnight": -1.273,
+        "today": -1.304
       },
-      "est_nav": 3.0056,
-      "premium_pct": 4.11,
+      "est_nav": 2.9419,
+      "premium_pct": 6.36,
       "naive_premium_pct": 3.76,
       "haoetf": null
     }
