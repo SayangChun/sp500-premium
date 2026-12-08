@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:55:14+08:00",
+  "generated_at": "2026-12-08T19:25:54+08:00",
   "scope": "仅跟踪标普500指数（剔除行业/主题衍生品）",
   "config": {
     "position_default": 0.95,
@@ -9,16 +9,16 @@
     "es_futures": {
       "name": "E-mini S&P 500（12月）",
       "source": "tencent",
-      "price": 7261.9,
+      "price": 7256.34,
       "prev_close": 7231.25,
-      "chg_pct": 0.42,
-      "time": "2026-12-08 17:54:07"
+      "chg_pct": 0.35,
+      "time": "2026-12-08 19:24:07"
     },
     "fx": {
       "name": "USD/CNY",
       "source": "Yahoo",
-      "price": 6.6729,
-      "time": "2026-12-08 17:54:02"
+      "price": 6.6606,
+      "time": "2026-12-08 19:20:53"
     },
     "spx_klines": {
       "2026-10-19": 7690.73,
@@ -55,11 +55,11 @@
       "2026-12-02": 7401.26,
       "2026-12-03": 7405.98,
       "2026-12-04": 7297.07,
-      "2026-12-07": 7206.19
+      "2026-12-07": 7222.54
     },
     "spx_last": {
       "date": "2026-12-07",
-      "close": 7206.19
+      "close": 7222.54
     }
   },
   "funds": [
@@ -70,24 +70,24 @@
       "market": "SH",
       "secid": "1.513500",
       "price": 2.555,
-      "chg_pct": 0.79,
-      "amount": 153920000.0,
-      "quote_time": "2026-12-08 16:14:43",
-      "quote_source": "tencent",
+      "chg_pct": 0.0002,
+      "amount": null,
+      "quote_time": "2026-12-08 16:11:43",
+      "quote_source": "push2",
       "nav_source": "fundmobapi",
-      "nav": 2.3133,
-      "nav_date": "2026-12-04",
-      "nav_chg_pct": -1.48,
-      "position": 1.0034,
+      "nav": 2.2906,
+      "nav_date": "2026-12-07",
+      "nav_chg_pct": -0.98,
+      "position": 1.003,
       "position_method": "rolling_ols",
-      "position_points": 20,
+      "position_points": 21,
       "r_idx_parts": {
-        "overnight": -1.245,
-        "today": 0.424
+        "overnight": 0.0,
+        "today": 0.347
       },
-      "est_nav": 2.2942,
-      "premium_pct": 11.37,
-      "naive_premium_pct": 10.45,
+      "est_nav": 2.2986,
+      "premium_pct": 11.16,
+      "naive_premium_pct": 11.54,
       "haoetf": null
     },
     {
@@ -97,10 +97,10 @@
       "market": "SZ",
       "secid": "0.159612",
       "price": 1.987,
-      "chg_pct": 0.81,
-      "amount": 25120000.0,
-      "quote_time": "2026-12-08 16:14:45",
-      "quote_source": "tencent",
+      "chg_pct": 0.00016,
+      "amount": null,
+      "quote_time": "2026-12-08 15:34:27",
+      "quote_source": "push2",
       "nav_source": "fundmobapi",
       "nav": 1.8146,
       "nav_date": "2026-12-04",
@@ -109,11 +109,11 @@
       "position_method": "rolling_ols",
       "position_points": 20,
       "r_idx_parts": {
-        "overnight": -1.245,
-        "today": 0.424
+        "overnight": -1.021,
+        "today": 0.347
       },
-      "est_nav": 1.7997,
-      "premium_pct": 10.41,
+      "est_nav": 1.8024,
+      "premium_pct": 10.24,
       "naive_premium_pct": 9.5,
       "haoetf": null
     },
@@ -124,23 +124,23 @@
       "market": "SZ",
       "secid": "0.159655",
       "price": 1.927,
-      "chg_pct": 0.89,
-      "amount": 148450000.0,
-      "quote_time": "2026-12-08 16:14:30",
-      "quote_source": "tencent",
+      "chg_pct": 0.00017,
+      "amount": null,
+      "quote_time": "2026-12-08 15:34:18",
+      "quote_source": "push2",
       "nav_source": "fundmobapi",
       "nav": 1.754,
       "nav_date": "2026-12-07",
       "nav_chg_pct": -1.08,
-      "position": 0.9933,
+      "position": 0.9958,
       "position_method": "rolling_ols",
       "position_points": 21,
       "r_idx_parts": {
         "overnight": 0.0,
-        "today": 0.424
+        "today": 0.347
       },
-      "est_nav": 1.7614,
-      "premium_pct": 9.4,
+      "est_nav": 1.7601,
+      "premium_pct": 9.48,
       "naive_premium_pct": 9.86,
       "haoetf": null
     },
@@ -151,24 +151,24 @@
       "market": "SH",
       "secid": "1.513650",
       "price": 1.918,
-      "chg_pct": 0.89,
-      "amount": 341400000.0,
-      "quote_time": "2026-12-08 16:14:42",
-      "quote_source": "tencent",
+      "chg_pct": 0.00017,
+      "amount": null,
+      "quote_time": "2026-12-08 16:11:42",
+      "quote_source": "push2",
       "nav_source": "fundmobapi",
-      "nav": 1.7634,
-      "nav_date": "2026-12-04",
-      "nav_chg_pct": -1.46,
-      "position": 1.0028,
+      "nav": 1.746,
+      "nav_date": "2026-12-07",
+      "nav_chg_pct": -0.99,
+      "position": 1.0025,
       "position_method": "rolling_ols",
-      "position_points": 20,
+      "position_points": 21,
       "r_idx_parts": {
-        "overnight": -1.245,
-        "today": 0.424
+        "overnight": 0.0,
+        "today": 0.347
       },
-      "est_nav": 1.7489,
-      "premium_pct": 9.67,
-      "naive_premium_pct": 8.77,
+      "est_nav": 1.7521,
+      "premium_pct": 9.47,
+      "naive_premium_pct": 9.85,
       "haoetf": null
     },
     {
@@ -178,24 +178,24 @@
       "market": "SZ",
       "secid": "0.161125",
       "price": 3.141,
-      "chg_pct": 0.77,
-      "amount": 9860000.0,
-      "quote_time": "2026-12-08 16:14:18",
-      "quote_source": "tencent",
+      "chg_pct": 0.00024,
+      "amount": null,
+      "quote_time": "2026-12-08 15:34:18",
+      "quote_source": "push2",
       "nav_source": "fundmobapi",
-      "nav": 2.9738,
-      "nav_date": "2026-12-04",
-      "nav_chg_pct": -1.39,
-      "position": 0.9484,
+      "nav": 2.946,
+      "nav_date": "2026-12-07",
+      "nav_chg_pct": -0.93,
+      "position": 0.948,
       "position_method": "rolling_ols",
-      "position_points": 20,
+      "position_points": 21,
       "r_idx_parts": {
-        "overnight": -1.245,
-        "today": 0.424
+        "overnight": 0.0,
+        "today": 0.347
       },
-      "est_nav": 2.9506,
-      "premium_pct": 6.45,
-      "naive_premium_pct": 5.62,
+      "est_nav": 2.9557,
+      "premium_pct": 6.27,
+      "naive_premium_pct": 6.62,
       "haoetf": null
     }
   ]
