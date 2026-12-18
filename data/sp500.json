@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:00:10+08:00",
+  "generated_at": "2026-12-18T18:27:37+08:00",
   "scope": "仅跟踪标普500指数（剔除行业/主题衍生品）",
   "config": {
     "position_default": 0.95,
@@ -9,16 +9,16 @@
     "es_futures": {
       "name": "E-mini S&P 500（12月）",
       "source": "tencent",
-      "price": 7223.84,
+      "price": 7245.45,
       "prev_close": 7260.75,
-      "chg_pct": -0.51,
-      "time": "2026-12-18 13:58:03"
+      "chg_pct": -0.21,
+      "time": "2026-12-18 18:27:03"
     },
     "fx": {
       "name": "USD/CNY",
       "source": "Yahoo",
-      "price": 6.7051,
-      "time": "2026-12-18 13:59:02"
+      "price": 6.6936,
+      "time": "2026-12-18 18:24:30"
     },
     "spx_klines": {
       "2026-10-29": 7720.39,
@@ -55,11 +55,11 @@
       "2026-12-14": 6984.58,
       "2026-12-15": 6893.46,
       "2026-12-16": 6974.08,
-      "2026-12-17": 7160.51
+      "2026-12-17": 7196.6
     },
     "spx_last": {
       "date": "2026-12-17",
-      "close": 7160.51
+      "close": 7196.6
     }
   },
   "funds": [
@@ -69,25 +69,25 @@
       "company": "博时基金",
       "market": "SH",
       "secid": "1.513500",
-      "price": 2.521,
-      "chg_pct": 0.12,
-      "amount": 130790000.0,
-      "quote_time": "2026-12-18 13:59:01",
-      "quote_source": "tencent",
+      "price": 2.52,
+      "chg_pct": 2e-05,
+      "amount": null,
+      "quote_time": "2026-12-18 16:11:43",
+      "quote_source": "push2",
       "nav_source": "fundmobapi",
-      "nav": 2.2119,
-      "nav_date": "2026-12-16",
-      "nav_chg_pct": 1.18,
-      "position": 1.0047,
+      "nav": 2.2838,
+      "nav_date": "2026-12-17",
+      "nav_chg_pct": 3.25,
+      "position": 1.0061,
       "position_method": "rolling_ols",
-      "position_points": 20,
+      "position_points": 21,
       "r_idx_parts": {
-        "overnight": 2.673,
-        "today": -0.508
+        "overnight": 0.0,
+        "today": -0.211
       },
-      "est_nav": 2.258,
-      "premium_pct": 11.65,
-      "naive_premium_pct": 13.97,
+      "est_nav": 2.279,
+      "premium_pct": 10.58,
+      "naive_premium_pct": 10.34,
       "haoetf": null
     },
     {
@@ -96,11 +96,11 @@
       "company": "国泰基金",
       "market": "SZ",
       "secid": "0.159612",
-      "price": 1.973,
-      "chg_pct": 0.2,
-      "amount": 9860000.0,
-      "quote_time": "2026-12-18 13:58:48",
-      "quote_source": "tencent",
+      "price": 1.969,
+      "chg_pct": 0.0,
+      "amount": null,
+      "quote_time": "2026-12-18 15:34:06",
+      "quote_source": "push2",
       "nav_source": "fundmobapi",
       "nav": 1.7351,
       "nav_date": "2026-12-16",
@@ -109,12 +109,12 @@
       "position_method": "rolling_ols",
       "position_points": 20,
       "r_idx_parts": {
-        "overnight": 2.673,
-        "today": -0.508
+        "overnight": 3.191,
+        "today": -0.211
       },
-      "est_nav": 1.7712,
-      "premium_pct": 11.4,
-      "naive_premium_pct": 13.71,
+      "est_nav": 1.7823,
+      "premium_pct": 10.48,
+      "naive_premium_pct": 13.48,
       "haoetf": null
     },
     {
@@ -123,25 +123,25 @@
       "company": "华夏基金",
       "market": "SZ",
       "secid": "0.159655",
-      "price": 1.902,
-      "chg_pct": 0.32,
-      "amount": 83490000.0,
-      "quote_time": "2026-12-18 13:59:00",
-      "quote_source": "tencent",
+      "price": 1.906,
+      "chg_pct": 0.0001,
+      "amount": null,
+      "quote_time": "2026-12-18 15:34:54",
+      "quote_source": "push2",
       "nav_source": "fundmobapi",
-      "nav": 1.7048,
-      "nav_date": "2026-12-16",
-      "nav_chg_pct": 1.34,
-      "position": 0.9978,
+      "nav": 1.7603,
+      "nav_date": "2026-12-17",
+      "nav_chg_pct": 3.26,
+      "position": 1.0,
       "position_method": "rolling_ols",
-      "position_points": 20,
+      "position_points": 21,
       "r_idx_parts": {
-        "overnight": 2.673,
-        "today": -0.508
+        "overnight": 0.0,
+        "today": -0.211
       },
-      "est_nav": 1.7401,
-      "premium_pct": 9.3,
-      "naive_premium_pct": 11.57,
+      "est_nav": 1.7566,
+      "premium_pct": 8.51,
+      "naive_premium_pct": 8.28,
       "haoetf": null
     },
     {
@@ -151,10 +151,10 @@
       "market": "SH",
       "secid": "1.513650",
       "price": 1.882,
-      "chg_pct": 0.32,
-      "amount": 249690000.0,
-      "quote_time": "2026-12-18 13:58:59",
-      "quote_source": "tencent",
+      "chg_pct": 6e-05,
+      "amount": null,
+      "quote_time": "2026-12-18 16:11:50",
+      "quote_source": "push2",
       "nav_source": "fundmobapi",
       "nav": 1.6858,
       "nav_date": "2026-12-16",
@@ -163,11 +163,11 @@
       "position_method": "rolling_ols",
       "position_points": 20,
       "r_idx_parts": {
-        "overnight": 2.673,
-        "today": -0.508
+        "overnight": 3.191,
+        "today": -0.211
       },
-      "est_nav": 1.7209,
-      "premium_pct": 9.36,
+      "est_nav": 1.7317,
+      "premium_pct": 8.68,
       "naive_premium_pct": 11.64,
       "haoetf": null
     },
@@ -177,25 +177,25 @@
       "company": "易方达基金",
       "market": "SZ",
       "secid": "0.161125",
-      "price": 3.078,
-      "chg_pct": 0.49,
-      "amount": 11370000.0,
-      "quote_time": "2026-12-18 13:58:27",
-      "quote_source": "tencent",
+      "price": 3.076,
+      "chg_pct": 0.00013,
+      "amount": null,
+      "quote_time": "2026-12-18 15:34:39",
+      "quote_source": "push2",
       "nav_source": "fundmobapi",
-      "nav": 2.8495,
-      "nav_date": "2026-12-16",
-      "nav_chg_pct": 1.1,
-      "position": 0.9494,
+      "nav": 2.9369,
+      "nav_date": "2026-12-17",
+      "nav_chg_pct": 3.07,
+      "position": 0.9508,
       "position_method": "rolling_ols",
-      "position_points": 20,
+      "position_points": 21,
       "r_idx_parts": {
-        "overnight": 2.673,
-        "today": -0.508
+        "overnight": 0.0,
+        "today": -0.211
       },
-      "est_nav": 2.9055,
-      "premium_pct": 5.94,
-      "naive_premium_pct": 8.02,
+      "est_nav": 2.931,
+      "premium_pct": 4.95,
+      "naive_premium_pct": 4.74,
       "haoetf": null
     }
   ]
