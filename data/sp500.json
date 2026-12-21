@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:02:11+08:00",
+  "generated_at": "2026-12-21T14:32:33+08:00",
   "scope": "仅跟踪标普500指数（剔除行业/主题衍生品）",
   "config": {
     "position_default": 0.95,
@@ -9,16 +9,16 @@
     "es_futures": {
       "name": "E-mini S&P 500（12月）",
       "source": "tencent",
-      "price": 7381.13,
+      "price": 7392.03,
       "prev_close": 7372.0,
-      "chg_pct": 0.12,
-      "time": "2026-12-21 12:01:08"
+      "chg_pct": 0.27,
+      "time": "2026-12-21 14:32:00"
     },
     "fx": {
       "name": "USD/CNY",
       "source": "Yahoo",
-      "price": 6.7053,
-      "time": "2026-12-21 12:01:17"
+      "price": 6.7043,
+      "time": "2026-12-21 14:31:58"
     },
     "spx_klines": {
       "2026-10-30": 7580.07,
@@ -69,11 +69,11 @@
       "company": "博时基金",
       "market": "SH",
       "secid": "1.513500",
-      "price": 2.547,
-      "chg_pct": 0.00027,
-      "amount": null,
-      "quote_time": "2026-12-21 12:01:31",
-      "quote_source": "push2",
+      "price": 2.549,
+      "chg_pct": 1.15,
+      "amount": 249100000.0,
+      "quote_time": "2026-12-21 14:32:01",
+      "quote_source": "tencent",
       "nav_source": "fundmobapi",
       "nav": 2.2838,
       "nav_date": "2026-12-17",
@@ -83,11 +83,11 @@
       "position_points": 20,
       "r_idx_parts": {
         "overnight": 1.455,
-        "today": 0.124
+        "today": 0.272
       },
-      "est_nav": 2.3201,
-      "premium_pct": 9.78,
-      "naive_premium_pct": 11.52,
+      "est_nav": 2.3232,
+      "premium_pct": 9.72,
+      "naive_premium_pct": 11.61,
       "haoetf": null
     },
     {
@@ -96,11 +96,11 @@
       "company": "国泰基金",
       "market": "SZ",
       "secid": "0.159612",
-      "price": 1.992,
-      "chg_pct": 0.00023,
-      "amount": null,
-      "quote_time": "2026-12-21 12:00:54",
-      "quote_source": "push2",
+      "price": 1.993,
+      "chg_pct": 1.22,
+      "amount": 24490000.0,
+      "quote_time": "2026-12-21 14:32:00",
+      "quote_source": "tencent",
       "nav_source": "fundmobapi",
       "nav": 1.7914,
       "nav_date": "2026-12-17",
@@ -110,11 +110,11 @@
       "position_points": 20,
       "r_idx_parts": {
         "overnight": 1.455,
-        "today": 0.124
+        "today": 0.272
       },
-      "est_nav": 1.8198,
-      "premium_pct": 9.46,
-      "naive_premium_pct": 11.2,
+      "est_nav": 1.8222,
+      "premium_pct": 9.37,
+      "naive_premium_pct": 11.25,
       "haoetf": null
     },
     {
@@ -123,11 +123,11 @@
       "company": "华夏基金",
       "market": "SZ",
       "secid": "0.159655",
-      "price": 1.934,
-      "chg_pct": 0.00028000000000000003,
-      "amount": null,
-      "quote_time": "2026-12-21 12:01:42",
-      "quote_source": "push2",
+      "price": 1.944,
+      "chg_pct": 1.99,
+      "amount": 192310000.0,
+      "quote_time": "2026-12-21 14:32:00",
+      "quote_source": "tencent",
       "nav_source": "fundmobapi",
       "nav": 1.7603,
       "nav_date": "2026-12-17",
@@ -137,11 +137,11 @@
       "position_points": 20,
       "r_idx_parts": {
         "overnight": 1.455,
-        "today": 0.124
+        "today": 0.272
       },
-      "est_nav": 1.7881,
-      "premium_pct": 8.16,
-      "naive_premium_pct": 9.87,
+      "est_nav": 1.7904,
+      "premium_pct": 8.58,
+      "naive_premium_pct": 10.44,
       "haoetf": null
     },
     {
@@ -150,11 +150,11 @@
       "company": "南方基金",
       "market": "SH",
       "secid": "1.513650",
-      "price": 1.909,
-      "chg_pct": 0.00027,
-      "amount": null,
-      "quote_time": "2026-12-21 12:01:37",
-      "quote_source": "push2",
+      "price": 1.914,
+      "chg_pct": 1.7,
+      "amount": 487270000.0,
+      "quote_time": "2026-12-21 14:32:01",
+      "quote_source": "tencent",
       "nav_source": "fundmobapi",
       "nav": 1.7402,
       "nav_date": "2026-12-17",
@@ -164,11 +164,11 @@
       "position_points": 20,
       "r_idx_parts": {
         "overnight": 1.455,
-        "today": 0.124
+        "today": 0.272
       },
-      "est_nav": 1.7678,
-      "premium_pct": 7.98,
-      "naive_premium_pct": 9.7,
+      "est_nav": 1.7702,
+      "premium_pct": 8.13,
+      "naive_premium_pct": 9.99,
       "haoetf": null
     },
     {
@@ -177,11 +177,11 @@
       "company": "易方达基金",
       "market": "SZ",
       "secid": "0.161125",
-      "price": 3.124,
-      "chg_pct": 0.00048,
-      "amount": null,
-      "quote_time": "2026-12-21 12:00:45",
-      "quote_source": "push2",
+      "price": 3.125,
+      "chg_pct": 1.59,
+      "amount": 14800000.0,
+      "quote_time": "2026-12-21 14:31:54",
+      "quote_source": "tencent",
       "nav_source": "fundmobapi",
       "nav": 2.9369,
       "nav_date": "2026-12-17",
@@ -191,11 +191,11 @@
       "position_points": 20,
       "r_idx_parts": {
         "overnight": 1.455,
-        "today": 0.124
+        "today": 0.272
       },
-      "est_nav": 2.981,
-      "premium_pct": 4.8,
-      "naive_premium_pct": 6.37,
+      "est_nav": 2.9847,
+      "premium_pct": 4.7,
+      "naive_premium_pct": 6.4,
       "haoetf": null
     }
   ]
