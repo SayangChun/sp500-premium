@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:56:05+08:00",
+  "generated_at": "2026-12-23T03:53:18+08:00",
   "scope": "仅跟踪标普500指数（剔除行业/主题衍生品）",
   "config": {
     "position_default": 0.95,
@@ -9,16 +9,16 @@
     "es_futures": {
       "name": "E-mini S&P 500（12月）",
       "source": "tencent",
-      "price": 7366.92,
+      "price": 7370.47,
       "prev_close": 7414.75,
-      "chg_pct": -0.65,
-      "time": "2026-12-22 22:55:08"
+      "chg_pct": -0.6,
+      "time": "2026-12-23 03:52:10"
     },
     "fx": {
       "name": "USD/CNY",
       "source": "Yahoo",
-      "price": 6.6956,
-      "time": "2026-12-22 22:52:57"
+      "price": 6.706,
+      "time": "2026-12-23 02:57:01"
     },
     "spx_klines": {
       "2026-11-03": 7568.92,
@@ -83,10 +83,10 @@
       "position_points": 21,
       "r_idx_parts": {
         "overnight": -0.689,
-        "today": -0.645
+        "today": -0.597
       },
-      "est_nav": 2.3002,
-      "premium_pct": 11.81,
+      "est_nav": 2.3014,
+      "premium_pct": 11.76,
       "naive_premium_pct": 10.32,
       "haoetf": null
     },
@@ -110,10 +110,10 @@
       "position_points": 21,
       "r_idx_parts": {
         "overnight": -0.689,
-        "today": -0.645
+        "today": -0.597
       },
-      "est_nav": 1.8042,
-      "premium_pct": 10.68,
+      "est_nav": 1.8051,
+      "premium_pct": 10.63,
       "naive_premium_pct": 9.2,
       "haoetf": null
     },
@@ -137,10 +137,10 @@
       "position_points": 21,
       "r_idx_parts": {
         "overnight": -0.689,
-        "today": -0.645
+        "today": -0.597
       },
-      "est_nav": 1.772,
-      "premium_pct": 10.16,
+      "est_nav": 1.7729,
+      "premium_pct": 10.1,
       "naive_premium_pct": 8.69,
       "haoetf": null
     },
@@ -164,10 +164,10 @@
       "position_points": 21,
       "r_idx_parts": {
         "overnight": -0.689,
-        "today": -0.645
+        "today": -0.597
       },
-      "est_nav": 1.7532,
-      "premium_pct": 10.09,
+      "est_nav": 1.754,
+      "premium_pct": 10.03,
       "naive_premium_pct": 8.61,
       "haoetf": null
     },
@@ -191,10 +191,10 @@
       "position_points": 21,
       "r_idx_parts": {
         "overnight": -0.689,
-        "today": -0.645
+        "today": -0.597
       },
-      "est_nav": 2.9578,
-      "premium_pct": 6.23,
+      "est_nav": 2.9592,
+      "premium_pct": 6.18,
       "naive_premium_pct": 4.88,
       "haoetf": null
     }
