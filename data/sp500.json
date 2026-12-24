@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:28:30+08:00",
+  "generated_at": "2026-12-25T02:46:05+08:00",
   "scope": "仅跟踪标普500指数（剔除行业/主题衍生品）",
   "config": {
     "position_default": 0.95,
@@ -9,16 +9,16 @@
     "es_futures": {
       "name": "E-mini S&P 500（12月）",
       "source": "tencent",
-      "price": 7464.0,
+      "price": 7491.1,
       "prev_close": 7441.5,
-      "chg_pct": 0.3,
-      "time": "2026-12-24 22:28:02"
+      "chg_pct": 0.67,
+      "time": "2026-12-25 02:14:59"
     },
     "fx": {
       "name": "USD/CNY",
       "source": "Yahoo",
       "price": 6.6684,
-      "time": "2026-12-24 22:24:25"
+      "time": "2026-12-25 02:44:17"
     },
     "spx_klines": {
       "2026-11-04": 7688.62,
@@ -83,10 +83,10 @@
       "position_points": 21,
       "r_idx_parts": {
         "overnight": 0.0,
-        "today": 0.302
+        "today": 0.667
       },
-      "est_nav": 2.3475,
-      "premium_pct": 10.71,
+      "est_nav": 2.3561,
+      "premium_pct": 10.31,
       "naive_premium_pct": 11.05,
       "haoetf": null
     },
@@ -110,10 +110,10 @@
       "position_points": 21,
       "r_idx_parts": {
         "overnight": 0.0,
-        "today": 0.302
+        "today": 0.667
       },
-      "est_nav": 1.8413,
-      "premium_pct": 10.14,
+      "est_nav": 1.848,
+      "premium_pct": 9.74,
       "naive_premium_pct": 10.48,
       "haoetf": null
     },
@@ -137,10 +137,10 @@
       "position_points": 21,
       "r_idx_parts": {
         "overnight": 0.0,
-        "today": 0.302
+        "today": 0.667
       },
-      "est_nav": 1.8073,
-      "premium_pct": 9.94,
+      "est_nav": 1.8138,
+      "premium_pct": 9.55,
       "naive_premium_pct": 10.27,
       "haoetf": null
     },
@@ -164,10 +164,10 @@
       "position_points": 21,
       "r_idx_parts": {
         "overnight": 0.0,
-        "today": 0.302
+        "today": 0.667
       },
-      "est_nav": 1.7894,
-      "premium_pct": 8.81,
+      "est_nav": 1.7959,
+      "premium_pct": 8.41,
       "naive_premium_pct": 9.14,
       "haoetf": null
     },
@@ -191,10 +191,10 @@
       "position_points": 21,
       "r_idx_parts": {
         "overnight": 0.0,
-        "today": 0.302
+        "today": 0.667
       },
-      "est_nav": 3.0156,
-      "premium_pct": 5.12,
+      "est_nav": 3.026,
+      "premium_pct": 4.76,
       "naive_premium_pct": 5.42,
       "haoetf": null
     }
