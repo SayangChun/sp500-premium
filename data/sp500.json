@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:04:59+08:00",
+  "generated_at": "2026-12-29T07:40:44+08:00",
   "scope": "仅跟踪标普500指数（剔除行业/主题衍生品）",
   "config": {
     "position_default": 0.95,
@@ -9,16 +9,16 @@
     "es_futures": {
       "name": "E-mini S&P 500（12月）",
       "source": "tencent",
-      "price": 7463.08,
-      "prev_close": 7494.25,
-      "chg_pct": -0.42,
-      "time": "2026-12-29 02:04:08"
+      "price": 7480.82,
+      "prev_close": 7480.25,
+      "chg_pct": 0.01,
+      "time": "2026-12-29 07:39:04"
     },
     "fx": {
       "name": "USD/CNY",
       "source": "Yahoo",
-      "price": 6.6816,
-      "time": "2026-12-29 02:04:31"
+      "price": 6.6713,
+      "time": "2026-12-29 06:44:20"
     },
     "spx_klines": {
       "2026-11-06": 7376.86,
